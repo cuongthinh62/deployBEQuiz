@@ -10,7 +10,7 @@ const app = express()
 
 app.use(
   cors({
-    origin: 'https://quiz-deploy-vercel.vercel.app',
+    origin: 'https://deploy-fe-quiz.vercel.app',
     credentials: true
   })
 )
